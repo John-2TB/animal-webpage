@@ -2,11 +2,48 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/images/logo.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vite + Tailwind + GSAP</title>
+  <title>Fauna</title>
   <link rel="stylesheet" href="./src/style.css" /> 
 </head>
-<body>
+<body class="bg-bg-main text-text-main relative overflow-x-hidden">
+  <!-- Navigation scetion -->
+  <nav class="w-full fixed z-50 overflow-x-hidden">
+    <div class="flex flex-col items-center md:gap-0 md:flex-row md:justify-between md:px-5 text-sm">
+      <a href="#hero">
+        <img src="/images/logo.svg" alt="" class="w-20 h-20">
+      </a>
+
+      <ul class="flex-center gap-3 text-lg font-inter md:gap-12">
+        <li><a href="#mammals">Mammals</a></li>
+        <li><a href="#aves">Aves</a></li>
+        <li><a href="#reptiles">Reptiles</a></li>
+        <li><a href="#amphibians">Amphibians</a></li>
+        <li><a href="#fishes">Fishes</a></li>
+        <li><a href="#insects">Insects</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero section -->
+   <section id="hero" class="relative custom-padding pt-40 md:pt-50 flex flex-col justify-between h-screen">
+    <div class=" z-10 self-start">
+      <h1 class="font-climate text-6xl leading-18 md:text-7xl" id="hero-text">THE UNTAMED</h1>
+      <p class="font-bebas text-2xl mt-2 text-shadow-black text-[#c5c5c5]" id="hero-subtext">An interactive visual study of Earth’s species.</p>
+    </div>
+
+    <img src="/images/chameleon.png" alt="" class="absolute -translate-y-10.5 left-0 md:top-8 md:z-0 min-[1480px]:z-20" id="hero-image">
+
+    <div class="self-end max-w-90 min-w-58 z-30 mb-42 md:mb-0 text-[#ffffff]">
+      <p class="text-xl" id="hero-info">A living archive designed to observe, study, and understand the animal kingdom. From survival strategies to unique physical adaptations, discover how species across six distinct classes thrive in the wild.</p>
+    </div>
+   </section>
+
+   <!-- Mammals Section -->
+    <section id="mammals" class="bg-bg-main w-full z-30">
+      <h1 class="font-syne">Mammals</h1>
+    </section>
 
   <script type="module" src="./src/main.js"></script>
 </body>
