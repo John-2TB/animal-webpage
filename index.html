@@ -27,22 +27,77 @@
   </nav>
 
   <!-- Hero section -->
-   <section id="hero" class="relative custom-padding pt-40 md:pt-50 flex flex-col justify-between h-screen">
-    <div class=" z-10 self-start">
-      <h1 class="font-climate text-6xl leading-18 md:text-7xl" id="hero-text">THE UNTAMED</h1>
-      <p class="font-bebas text-2xl mt-2 text-shadow-black text-[#c5c5c5]" id="hero-subtext">An interactive visual study of Earth’s species.</p>
+   <section id="hero" class="custom-padding pt-32 md:pt-50 grid grid-cols-1 bg-[url(/images/noise.png)] w-full h-vh md:h-[134vh]">
+    <div class=" self-start md:col-span-3 relative">
+      <h1 class="font-climate text-6xl leading-18 md:text-7xl relative" id="hero-text">THE<span class="md: md:z-10 md:pl-4">UNTAMED</span></h1>
+      <p class="font-bebas text-2xl mt-2 text-shadow-black absolute z-10" id="hero-subtext">An interactive visual study of Earth’s species.</p>
     </div>
 
-    <img src="/images/chameleon.png" alt="" class="absolute -translate-y-10.5 left-0 md:top-8 md:z-0 min-[1480px]:z-20" id="hero-image">
+    <img src="/images/chameleon.png" alt="" class="-translate-y-7 md:top-8 self-center col-span-8 w-full h-full -translate-x-15 scale-[1.2] md:scale-[1.7] md:w-full md:h-128 md:object-contain md:-translate-x-90" id="hero-image">
 
-    <div class="self-end max-w-90 min-w-58 z-30 mb-42 md:mb-0 text-[#ffffff]">
+    <div class=" md:mb-0 text-[#ffffff] -translate-y-12 md:-translate-y-42 col-span-1">
       <p class="text-xl" id="hero-info">A living archive designed to observe, study, and understand the animal kingdom. From survival strategies to unique physical adaptations, discover how species across six distinct classes thrive in the wild.</p>
     </div>
    </section>
 
    <!-- Mammals Section -->
-    <section id="mammals" class="bg-bg-main w-full z-30">
-      <h1 class="font-syne">Mammals</h1>
+    <section id="mammals" class="bg-bg-main w-full custom-padding h-dvh flex flex-col items-center pt-8">
+      <div class="flex flex-col items-center justify-center">
+        <h1 class="font-syne text-4xl font-extrabold ">01. Class: Mammalia</h1>
+        <h2 class="font-syne font-extrabold">THE WARM-BLOODED ADAPTORS</h2>
+      </div>
+
+      <div class="pt-4 grid grid-cols-1 gap-9 md:grid-cols-2">
+        <!-- Text Area -->
+        <div class="flex flex-col items-center gap-4">
+          
+          <div id="mammals-info">
+            
+          </div>
+
+          <div class="border-t-2 border-accent/30 pl-4">
+            <h2 class="font-syne font-bold text-xl text-accent mb-3 uppercase tracking-wide flex items-center" id="mammals-fact-header"></h2>
+
+            <ul class="font-inter text-sm text-text-muted space-y-2.5 list-disc list-inside" id="mammals-fact">
+
+            </ul>
+          </div>
+        </div>
+
+        <!-- Image Area -->
+        <div class="md:col-span-1 relative overflow-hidden w-full h-full">
+          <div class="grid grid-cols-4">
+
+            <div class="relative overflow-hidden hidden md:inline-block after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none col-span-2 rounded-tl-lg">
+              <img src="/images/zebra-2.jpg" alt="Zebra" class="w-100% h-full object-cover">
+            </div>
+            <div class="relative overflow-hidden hidden md:inline-block after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none col-span-2 rounded-tr-lg">
+              <img src="/images/monkey.jpg" alt="Zebra" class="w-100% h-auto object-cover">
+            </div>
+
+          </div>
+
+          <div class="grid grid-cols-4">
+
+            <div class="relative overflow-hidden hidden md:inline-block after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none col-span-4">
+              <img src="/images/squirrel.jpg" alt="Zebra" class="w-full max-h-48 object-cover">
+            </div>
+
+          </div>
+
+          <div class="grid grid-cols-4">
+
+            <div class="relative overflow-hidden hidden md:inline-block after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none col-span-2  rounded-bl-lg">
+              <img src="/images/gorilla-2.jpg" alt="Gorilla" class="w-100% h-full object-cover">
+            </div>
+            <div class="relative overflow-hidden hidden md:inline-block after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none col-span-2  rounded-br-lg">
+              <img src="/images/elephant-2.jpg" alt="Cheetah" class="w-100% h-full object-cover">
+            </div>
+
+          </div>
+        </div>
+          
+      </div>
     </section>
 
   <script type="module" src="./src/main.js"></script>
