@@ -43,55 +43,127 @@
    <!-- Mammals Section -->
     <section id="mammals" class="bg-bg-main w-full custom-padding h-dvh flex flex-col items-center pt-8">
       <div class="flex flex-col items-center justify-center">
-        <h1 class="font-syne text-4xl font-extrabold ">01. Class: Mammalia</h1>
-        <h2 class="font-syne font-extrabold">THE WARM-BLOODED ADAPTORS</h2>
+        <h1 class="font-syne text-4xl font-extrabold" id="mammal-header-text">01. Class: Mammalia</h1>
+        <h2 class="font-syne font-extrabold" id="mammal-subtext">THE WARM-BLOODED ADAPTORS</h2>
       </div>
 
       <div class="pt-4 grid grid-cols-1 gap-9 md:grid-cols-2">
         <!-- Text Area -->
-        <div class="flex flex-col items-center gap-4">
+        <div class="flex flex-col items-center gap-4 relative">
           
-          <div id="mammals-info">
+          <div id="mammals-info" class="will-fade">
             
           </div>
 
-          <div class="border-t-2 border-accent/30 pl-4">
+          <div class="border-t-2 border-accent/30 pl-4 will-fade">
             <h2 class="font-syne font-bold text-xl text-accent mb-3 uppercase tracking-wide flex items-center" id="mammals-fact-header"></h2>
 
             <ul class="font-inter text-sm text-text-muted space-y-2.5 list-disc list-inside" id="mammals-fact">
 
             </ul>
           </div>
+
+          <!-- Video Section -->
+           <div>
+             <video src="/videos/mammals/lemurs.mp4" muted playsInline autoplay preload="auto" class=""></video>
+           </div>
         </div>
 
         <!-- Image Area -->
-        <div class="md:col-span-1 relative overflow-hidden w-full h-full">
+        <div class="md:col-span-1 relative overflow-hidden w-full h-full will-fade" id="mammal-images">
           <div class="grid grid-cols-4">
 
-            <div class="relative overflow-hidden hidden md:inline-block after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none col-span-2 rounded-tl-lg">
-              <img src="/images/zebra-2.jpg" alt="Zebra" class="w-100% h-full object-cover">
+            <div class="relative hidden md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group" id="m-images">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/zebra-2.jpg" alt="Zebra" class="w-full h-full object-cover">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center">
+                  <h1 class="font-inter text-2xl">Zebra</h1>
+                  <p class="font-inter">The Plains Zebra (<span class="italic">Equus quagga</span>)</p>
+                  <ul class="mt-4">
+                    <li class="font-inter px-2">Possess sharp eyesight, excellent hearing, and zig-zag running speeds up to 40 mph (64 km/h) to escape predators.</li>
+                  </ul>
+                </div>
+              </div>
             </div>
-            <div class="relative overflow-hidden hidden md:inline-block after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none col-span-2 rounded-tr-lg">
-              <img src="/images/monkey.jpg" alt="Zebra" class="w-100% h-auto object-cover">
+
+            <div class="relative hidden md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group" id="m-images">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/monkey.jpg" alt="Monkey" class="w-full h-full object-cover">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center">
+                  <h1 class="font-inter text-2xl">Monkey</h1>
+                  <p class="font-inter">The Rhesus Macaque (<span class="italic">Macaca mulatta</span>)</p>
+                  <ul class="mt-4">
+                    <li class="font-inter px-2">They use a complex language of facial expressions, such as a "silent bared-teeth display" to show submission or a "lip-smack" to de-escalate tension and keep peace within their massive social troops.</li>
+                  </ul>
+                </div>
+              </div>
             </div>
 
           </div>
 
           <div class="grid grid-cols-4">
 
-            <div class="relative overflow-hidden hidden md:inline-block after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none col-span-4">
-              <img src="/images/squirrel.jpg" alt="Zebra" class="w-full max-h-48 object-cover">
+            <div class="relative hidden md:block aspect-2/1 col-span-4 rounded-tl-lg perspective-[1000px] group" id="m-images">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/squirrel.jpg" alt="Squirrel" class="w-full h-full object-cover">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center">
+                  <h1 class="font-inter text-2xl">Squirrel</h1>
+                  <p class="font-inter"> Northern palm squirrel (<span class="italic">Funambulus pennantii</span>)</p>
+                  <ul class="mt-4">
+                    <li class="font-inter px-2">When they sense a predator like a hawk or a snake, they emit a sharp, bird-like screeching chirp while rapidly shaking their tails to warn other nearby squirrels of the imminent danger.</li>
+                  </ul>
+                </div>
+              </div>
             </div>
 
           </div>
 
           <div class="grid grid-cols-4">
 
-            <div class="relative overflow-hidden hidden md:inline-block after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none col-span-2  rounded-bl-lg">
-              <img src="/images/gorilla-2.jpg" alt="Gorilla" class="w-100% h-full object-cover">
+            <div class="relative hidden md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group" id="m-images">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/gorilla-2.jpg" alt="Gorilla" class="w-full h-full object-cover">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center">
+                  <h1 class="font-inter text-2xl">Gorilla</h1>
+                  <p class="font-inter"> Western lowland gorilla (<span class="italic">Gorilla gorilla gorilla</span>)</p>
+                  <ul class="mt-4">
+                    <li class="font-inter px-2">Every single night, they construct a completely new sleeping nest out of bent branches and leaves either on the ground or up in the trees, never sleeping in the same bed twice.</li>
+                  </ul>
+                </div>
+              </div>
             </div>
-            <div class="relative overflow-hidden hidden md:inline-block after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none col-span-2  rounded-br-lg">
-              <img src="/images/elephant-2.jpg" alt="Cheetah" class="w-100% h-full object-cover">
+
+            <div class="relative hidden md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group" id="m-images">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/elephant-2.jpg" alt="Elephant" class="w-full h-full object-cover">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center">
+                  <h1 class="font-inter text-2xl">Elephant</h1>
+                  <p class="font-inter">African bush elephant (<span class="italic">Loxodonta africana</span>)</p>
+                  <ul class="mt-4">
+                    <li class="font-inter px-2">They communicate over distances of several miles using low-frequency rumbles below the range of human hearing, which travel through the ground and are felt by other elephants using the sensitive pads of their feet.</li>
+                  </ul>
+                </div>
+              </div>
             </div>
 
           </div>
