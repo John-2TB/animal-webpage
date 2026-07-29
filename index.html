@@ -9,13 +9,13 @@
 </head>
 <body class="bg-bg-main text-text-main relative overflow-x-hidden">
   <!-- Navigation scetion -->
-  <nav class="w-full fixed z-50 overflow-x-hidden">
+  <nav class="w-full fixed z-50 top-0 left-0">
     <div class="flex flex-col items-center md:gap-0 md:flex-row md:justify-between md:px-5 text-sm">
       <a href="#hero">
         <img src="/images/logo.svg" alt="" class="w-20 h-20">
       </a>
 
-      <ul class="flex-center gap-3 text-lg font-inter md:gap-12">
+      <ul class="flex-center gap-3 text-sm md:text-lg font-inter md:gap-12">
         <li><a href="#mammals">Mammals</a></li>
         <li><a href="#aves">Aves</a></li>
         <li><a href="#reptiles">Reptiles</a></li>
@@ -29,7 +29,7 @@
   <!-- Hero section -->
    <section id="hero" class="custom-padding pt-32 md:pt-50 grid grid-cols-1 bg-[url(/images/noise.png)] w-full h-vh md:h-[134vh]">
     <div class=" self-start md:col-span-3 relative">
-      <h1 class="font-climate text-6xl leading-18 md:text-7xl relative" id="hero-text">THE<span class="md: md:z-10 md:pl-4">UNTAMED</span></h1>
+      <h1 class="font-climate text-4xl md:text-7xl relative" id="hero-text">THE<span class="md: md:z-10 md:pl-4">UNTAMED</span></h1>
       <p class="font-bebas text-2xl mt-2 text-shadow-black absolute z-10" id="hero-subtext">An interactive visual study of Earth’s species.</p>
     </div>
 
@@ -41,39 +41,34 @@
    </section>
 
    <!-- Mammals Section -->
-    <section id="mammals" class="bg-bg-main w-full custom-padding h-dvh flex flex-col items-center pt-8">
+    <section id="mammals" class="bg-bg-main w-full custom-padding  flex flex-col items-center pt-8 pb-70 relative">
       <div class="flex flex-col items-center justify-center">
-        <h1 class="font-syne text-4xl font-extrabold" id="mammal-header-text">01. Class: Mammalia</h1>
-        <h2 class="font-syne font-extrabold" id="mammal-subtext">THE WARM-BLOODED ADAPTORS</h2>
+        <h1 class="font-syne text-4xl font-extrabold class-header-text">01. Class: Mammalia</h1>
+        <h2 class="font-syne font-extrabold class-subtext">THE WARM-BLOODED ADAPTORS</h2>
       </div>
 
       <div class="pt-4 grid grid-cols-1 gap-9 md:grid-cols-2">
         <!-- Text Area -->
         <div class="flex flex-col items-center gap-4 relative">
           
-          <div id="mammals-info" class="will-fade">
+          <div class="will-fade class-info">
             
           </div>
 
           <div class="border-t-2 border-accent/30 pl-4 will-fade">
-            <h2 class="font-syne font-bold text-xl text-accent mb-3 uppercase tracking-wide flex items-center" id="mammals-fact-header"></h2>
+            <h2 class="font-syne font-bold text-xl text-accent mb-3 uppercase tracking-wide flex items-center class-fact-header"></h2>
 
-            <ul class="font-inter text-sm text-text-muted space-y-2.5 list-disc list-inside" id="mammals-fact">
+            <ul class="font-inter text-sm text-text-muted space-y-2.5 list-disc list-inside class-fact" >
 
             </ul>
           </div>
-
-          <!-- Video Section -->
-           <div>
-             <video src="/videos/mammals/lemurs.mp4" muted playsInline autoplay preload="auto" class=""></video>
-           </div>
         </div>
 
         <!-- Image Area -->
-        <div class="md:col-span-1 relative overflow-hidden w-full h-full will-fade" id="mammal-images">
+        <div class="md:col-span-1 relative overflow-hidden w-full h-full will-fade class-images">
           <div class="grid grid-cols-4">
 
-            <div class="relative hidden md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group" id="m-images">
+            <div class="relative hidden md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group class-images">
               <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
                 <!-- Front Card -->
                 <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
@@ -90,7 +85,7 @@
               </div>
             </div>
 
-            <div class="relative hidden md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group" id="m-images">
+            <div class="relative hidden md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group class-images">
               <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
                 <!-- Front Card -->
                 <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
@@ -111,7 +106,7 @@
 
           <div class="grid grid-cols-4">
 
-            <div class="relative hidden md:block aspect-2/1 col-span-4 rounded-tl-lg perspective-[1000px] group" id="m-images">
+            <div class="relative hidden md:block aspect-2/1 col-span-4 rounded-tl-lg perspective-[1000px] group class-images">
               <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
                 <!-- Front Card -->
                 <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
@@ -132,7 +127,7 @@
 
           <div class="grid grid-cols-4">
 
-            <div class="relative hidden md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group" id="m-images">
+            <div class="relative hidden md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group class-images">
               <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
                 <!-- Front Card -->
                 <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
@@ -148,8 +143,8 @@
                 </div>
               </div>
             </div>
-
-            <div class="relative hidden md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group" id="m-images">
+            
+            <div class="relative hidden md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group class-images">
               <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
                 <!-- Front Card -->
                 <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
@@ -171,6 +166,7 @@
           
       </div>
     </section>
+
 
   <script type="module" src="./src/main.js"></script>
 </body>

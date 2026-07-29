@@ -7,41 +7,7 @@ gsap.registerPlugin(ScrollTrigger, SplitText);
 // Import
 import { mammals, mammalsFact } from './constants';
 
-
-
-
-
-// DOM Section
-
-// Renders Mammals Info
-const mammalsInfo = document.getElementById('mammals-info');
-
-const renderMammalsInfo = mammals.map((info) => `
-  <p class="font-inter mb-4">${info}</p>
-`).join('');
-
-mammalsInfo.innerHTML = renderMammalsInfo;
-
-// Renders Mammals Facts
-const mammalsFactHeader = document.getElementById('mammals-fact-header');
-
-mammalsFactHeader.textContent = `${mammalsFact.length} Suprising Mammal Facts`;
-
-
-const mammalsFactContainer = document.getElementById('mammals-fact');
-const renderMammalsFacts = mammalsFact.map((facts) => `
-  <li>
-    <strong class="text-text-main">${facts.name}</strong> ${facts.content}
-  </li>
-`).join('');
-
-mammalsFactContainer.innerHTML = renderMammalsFacts;
-
-// ==================================
-// GSAP Section
-// ==================================
-
-// Nav section
+// GSAP Nav section
 const navTween = gsap.timeline({
   scrollTrigger: {
     trigger: 'nav',
@@ -76,37 +42,90 @@ heroTimeline.fromTo(heroText.words, {opacity: 0, yPercent: -100}, {opacity: 1, y
 .fromTo('#hero-image', {xPercent: -5, opacity: 0, yPercent: 10}, {xPercent: 0, opacity:1, yPercent: 0, duration: 1})
 .fromTo(heroInfo.lines, {opacity: 0, yPercent: 100}, {opacity: 1, yPercent: 0, stagger: 0.05}, '<');
 
-// Mammals Section
-const mammalHeaderText = SplitText.create('#mammal-header-text', {type: 'words'});
-const mammalSubText = SplitText.create('#mammal-subtext', {type: 'words'});
-const mammalInfoText = SplitText.create('#mammals-info', {type: 'words'});
-const mammalFactHeader = SplitText.create('#mammals-fact-header', {type: 'lines'});
-const mammalFact = SplitText.create('#mammals-fact', {type: 'lines'});
 
-const mammalTimeline = gsap.timeline({
-  scrollTrigger: {
-    trigger: '#mammals',
-    start: 'top 80%',
-    end: 'bottom bottom',
-    ease: 'power1.inOut',
-  }
-});
 
-mammalTimeline.fromTo(mammalHeaderText.words, {opacity: 0, y: -10,}, {opacity: 1, y: 0, stagger: 0.2})
-.fromTo(mammalSubText.words, {opacity: 0, y: -10}, {opacity: 1, y: 0, stagger: 0.2})
-.fromTo(mammalInfoText.words, {opacity: 0, yPercent: -100}, {opacity: 1, yPercent: 0})
-.fromTo(mammalFactHeader.lines, {opacity: 0, yPercent: -100}, {opacity: 1, yPercent: 0})
-.fromTo(mammalFact.lines, {opacity: 0, yPercent: -100}, {opacity: 1, yPercent: 0, stagger:0.02});
 
-const mammalImagesTimeline = gsap.timeline({
-  scrollTrigger: {
-    trigger: '#mammal-images',
-    start: 'center top',
-    end: 'bottom bottom',
-    ease: 'power1.inOut',
-  }
-});
+function renderSection(sectionId, classTextData, classFactData) {
 
-mammalTimeline.fromTo('#m-images', {opacity: 0, xPercent: 200}, {opacity: 1, xPercent: 0, stagger: 0.2})
+  const section = document.querySelector(sectionId);
+  if (!section) return;
 
-// Mammal videos
+  // xxxxxxxxxxxxxxxxxxxxxxxx
+  // DOM Section
+  // xxxxxxxxxxxxxxxxxxxxxxxx
+
+  const classInfo = document.querySelector('.class-info');
+  const classFactHeader = document.querySelector('.class-fact-header');
+  const classFactContainer = document.querySelector('.class-fact');
+
+
+  // Renders Class Info
+  if (classInfo) {
+    classInfo.innerHTML = classTextData.map((info) => `
+    <p class="font-inter mb-4">${info}</p>
+  `).join('');
+  };
+
+
+  // Renders Class Fact Header
+  if (classFactHeader) {
+    classFactHeader.textContent = `${classFactData.length} Suprising Mammal Facts`;
+  };
+
+  // Renders Class Fact
+  if (classFactContainer) {
+    classFactContainer.innerHTML = classFactData.map((facts) => `
+    <li>
+      <strong class="text-text-main">${facts.name}</strong> ${facts.content}
+    </li>
+  `).join('');
+  };
+
+
+
+
+  // ==================================
+  // GSAP Section
+  // ==================================
+
+  const classHeaderText = section.querySelector('.class-header-text');
+  const classSubText = section.querySelector('.class-subtext');
+  const classImages = section.querySelector('.class-images');
+    
+  const classHeaderTextSplit = SplitText.create(classHeaderText, {type: 'words'});
+  const classSubTextSplit = SplitText.create(classSubText, {type: 'words'});
+  const classInfoSplit = SplitText.create(classInfo, {type: 'words'});
+  const classFactHeaderSplit = SplitText.create(classFactHeader, {type: 'lines'});
+  const classFactContainerSplit = SplitText.create(classFactContainer, {type: 'lines'});
+
+  const classTimeline = gsap.timeline({
+    scrollTrigger: {
+      trigger: section,
+      start: 'top 80%',
+      end: 'bottom bottom',
+      ease: 'power1.inOut',
+    }
+  });
+
+  classTimeline.fromTo(classHeaderText.words, {opacity: 0, y: -10,}, {opacity: 1, y: 0, stagger: 0.2})
+  .fromTo(classSubText.words, {opacity: 0, y: -10}, {opacity: 1, y: 0, stagger: 0.2})
+  .fromTo(classInfoText.words, {opacity: 0, yPercent: -100}, {opacity: 1, yPercent: 0})
+  .fromTo(classFactHeader.lines, {opacity: 0, yPercent: -100}, {opacity: 1, yPercent: 0})
+  .fromTo(classFact.lines, {opacity: 0, yPercent: -100}, {opacity: 1, yPercent: 0, stagger:0.02});
+
+  const classImagesTimeline = gsap.timeline({
+    scrollTrigger: {
+      trigger: classImages,
+      start: 'top 80%',
+      end: 'bottom bottom',
+      ease: 'power1.inOut',
+    }
+  });
+
+  classImagesTimeline.fromTo(classImages, {opacity: 0, xPercent: 50}, {opacity: 1, xPercent: 0, stagger: 0.15, duration: 0.8});
+
+
+};
+
+
+renderSection('#mammals', mammals, mammalsFact)
