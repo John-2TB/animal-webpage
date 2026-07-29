@@ -5,7 +5,26 @@ import { ScrollTrigger, SplitText } from 'gsap/all';
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
 // Import
-import { mammals, mammalsFact } from './constants';
+import { 
+  mammals, 
+  mammalsFact,
+  mammalImage,
+  aves,
+  avesFact,
+  avesImage,
+  reptilia,
+  reptiliaFact,
+  reptiliaImage,
+  amphibians,
+  amphibiansFact,
+  amphibianImage,
+  pisces,
+  piscesFact,
+  piscesImage,
+  insecta,
+  insectaFact,
+  insectaImage
+} from './constants';
 
 // GSAP Nav section
 const navTween = gsap.timeline({
@@ -45,7 +64,7 @@ heroTimeline.fromTo(heroText.words, {opacity: 0, yPercent: -100}, {opacity: 1, y
 
 
 
-function renderSection(sectionId, classTextData, classFactData) {
+function renderSection(sectionId, classTextData, classFactData, classImageInfo) {
 
   const section = document.querySelector(sectionId);
   if (!section) return;
@@ -54,9 +73,12 @@ function renderSection(sectionId, classTextData, classFactData) {
   // DOM Section
   // xxxxxxxxxxxxxxxxxxxxxxxx
 
-  const classInfo = document.querySelector('.class-info');
-  const classFactHeader = document.querySelector('.class-fact-header');
-  const classFactContainer = document.querySelector('.class-fact');
+  const classInfo = section.querySelector('.class-info');
+  const classFactHeader = section.querySelector('.class-fact-header');
+  const classFactContainer = section.querySelector('.class-fact');
+  const imageInfo = section.querySelectorAll('.image-info');
+  const imageSrc = section.querySelectorAll('.image-src');
+
 
 
   // Renders Class Info
@@ -69,7 +91,7 @@ function renderSection(sectionId, classTextData, classFactData) {
 
   // Renders Class Fact Header
   if (classFactHeader) {
-    classFactHeader.textContent = `${classFactData.length} Suprising Mammal Facts`;
+    classFactHeader.textContent = `${classFactData.length} Suprising ${classTextData[classTextData.length - 1].class} Facts`;
   };
 
   // Renders Class Fact
@@ -79,6 +101,35 @@ function renderSection(sectionId, classTextData, classFactData) {
       <strong class="text-text-main">${facts.name}</strong> ${facts.content}
     </li>
   `).join('');
+  };
+
+  // Renders Image info
+  if (imageInfo) {
+    imageInfo.forEach((card, index) => {
+      const info = classImageInfo[index];
+
+      if (!info) return;
+
+      card.innerHTML = `
+      <h1 class="font-inter text-2xl">${info.name}</h1>
+      <p class="font-inter px-2">${info.specificName} (<span class="italic">${info.botanicalName}</span>)</p>
+      <ul class="mt-4">
+        <li class="font-inter px-2">${info.fact}</li>
+      </ul>
+      `
+    });
+    
+  };
+
+  // Renders The Image src
+  if (imageSrc) {
+    imageSrc.forEach((src, index) => {
+      const image = classImageInfo[index];
+
+      if(!image) return;
+
+      src.src = `${image.src}`
+    });
   };
 
 
@@ -107,11 +158,11 @@ function renderSection(sectionId, classTextData, classFactData) {
     }
   });
 
-  classTimeline.fromTo(classHeaderText.words, {opacity: 0, y: -10,}, {opacity: 1, y: 0, stagger: 0.2})
-  .fromTo(classSubText.words, {opacity: 0, y: -10}, {opacity: 1, y: 0, stagger: 0.2})
-  .fromTo(classInfoText.words, {opacity: 0, yPercent: -100}, {opacity: 1, yPercent: 0})
-  .fromTo(classFactHeader.lines, {opacity: 0, yPercent: -100}, {opacity: 1, yPercent: 0})
-  .fromTo(classFact.lines, {opacity: 0, yPercent: -100}, {opacity: 1, yPercent: 0, stagger:0.02});
+  classTimeline.fromTo(classHeaderTextSplit.words, {opacity: 0, y: -10,}, {opacity: 1, y: 0, stagger: 0.2})
+  .fromTo(classSubTextSplit.words, {opacity: 0, y: -10}, {opacity: 1, y: 0, stagger: 0.2})
+  .fromTo(classInfoSplit.words, {opacity: 0, yPercent: -100}, {opacity: 1, yPercent: 0})
+  .fromTo(classFactHeaderSplit.lines, {opacity: 0, yPercent: -100}, {opacity: 1, yPercent: 0})
+  .fromTo(classFactContainerSplit.lines, {opacity: 0, yPercent: -100}, {opacity: 1, yPercent: 0, stagger:0.02});
 
   const classImagesTimeline = gsap.timeline({
     scrollTrigger: {
@@ -128,4 +179,9 @@ function renderSection(sectionId, classTextData, classFactData) {
 };
 
 
-renderSection('#mammals', mammals, mammalsFact)
+renderSection('#mammalia', mammals, mammalsFact, mammalImage);
+renderSection('#aves', aves, avesFact, avesImage);
+renderSection('#reptilia', reptilia, reptiliaFact, reptiliaImage);
+renderSection('#amphibians', amphibians, amphibiansFact, amphibianImage);
+renderSection('#pisces', pisces, piscesFact, piscesImage);
+renderSection('#insecta', insecta, insectaFact, insectaImage);
