@@ -9,21 +9,27 @@ import {
   mammals, 
   mammalsFact,
   mammalImage,
+  mammalClass,
   aves,
   avesFact,
   avesImage,
+  avesClass,
   reptilia,
   reptiliaFact,
   reptiliaImage,
+  reptiliaClass,
   amphibians,
   amphibiansFact,
   amphibianImage,
+  amphibianClass,
   pisces,
   piscesFact,
   piscesImage,
+  piscesClass,
   insecta,
   insectaFact,
-  insectaImage
+  insectaImage,
+  insectaClass,
 } from './constants';
 
 // GSAP Nav section
@@ -64,7 +70,7 @@ heroTimeline.fromTo(heroText.words, {opacity: 0, yPercent: -100}, {opacity: 1, y
 
 
 
-function renderSection(sectionId, classTextData, classFactData, classImageInfo) {
+function renderSection(sectionId, classTextData, classFactData, classImageInfo, sectionClass) {
 
   const section = document.querySelector(sectionId);
   if (!section) return;
@@ -91,7 +97,7 @@ function renderSection(sectionId, classTextData, classFactData, classImageInfo) 
 
   // Renders Class Fact Header
   if (classFactHeader) {
-    classFactHeader.textContent = `${classFactData.length} Suprising ${classTextData[classTextData.length - 1].class} Facts`;
+    classFactHeader.textContent = `${classFactData.length} Suprising ${sectionClass} Facts`;
   };
 
   // Renders Class Fact
@@ -111,9 +117,9 @@ function renderSection(sectionId, classTextData, classFactData, classImageInfo) 
       if (!info) return;
 
       card.innerHTML = `
-      <h1 class="font-inter text-2xl">${info.name}</h1>
+      <h1 class="font-inter">${info.name}</h1>
       <p class="font-inter px-2">${info.specificName} (<span class="italic">${info.botanicalName}</span>)</p>
-      <ul class="mt-4">
+      <ul class="mt-2 md:mt-4">
         <li class="font-inter px-2">${info.fact}</li>
       </ul>
       `
@@ -178,10 +184,27 @@ function renderSection(sectionId, classTextData, classFactData, classImageInfo) 
 
 };
 
+function initFlipOnTap() {
+  const flipCards = document.querySelectorAll('.group');
 
-renderSection('#mammalia', mammals, mammalsFact, mammalImage);
-renderSection('#aves', aves, avesFact, avesImage);
-renderSection('#reptilia', reptilia, reptiliaFact, reptiliaImage);
-renderSection('#amphibians', amphibians, amphibiansFact, amphibianImage);
-renderSection('#pisces', pisces, piscesFact, piscesImage);
-renderSection('#insecta', insecta, insectaFact, insectaImage);
+  flipCards.forEach((card) => {
+    const inner = card.querySelector('.transform-3d');
+
+    card.addEventListener('click', () => {
+      // only act on mobile widths
+      if (window.innerWidth < 768) {
+        inner.classList.toggle('is-flipped');
+      }
+    });
+  });
+}
+
+
+renderSection('#mammalia', mammals, mammalsFact, mammalImage, mammalClass);
+renderSection('#aves', aves, avesFact, avesImage, avesClass);
+renderSection('#reptilia', reptilia, reptiliaFact, reptiliaImage, reptiliaClass);
+renderSection('#amphibians', amphibians, amphibiansFact, amphibianImage, amphibianClass);
+renderSection('#pisces', pisces, piscesFact, piscesImage, piscesClass);
+renderSection('#insecta', insecta, insectaFact, insectaImage, insectaClass);
+
+initFlipOnTap();

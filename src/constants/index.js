@@ -7,9 +7,6 @@ const mammals = [
   `The evolution of the class Mammalia has produced tremendous diversity in form and habit. Living kinds range in size from a bat weighing less than a gram and tiny shrews weighing but a few grams to the largest animal that has ever lived, the blue whale, which reaches a length of more than 30 metres (100 feet) and a weight of 180 metric tons (nearly 200 short [U.S.] tons). Every major habitat has been exploited by mammals that swim, fly, run, burrow, glide, or climb.`,
 
   `There are more than 6,800 species of living mammals, arranged in about 125 families and as many as 27–29 orders (familial and ordinal groupings sometimes vary among authorities). The rodents (order Rodentia) are the most numerous of existing mammals, in both number of species and number of individuals, and are one of the most diverse of living lineages. In contrast, the order Tubulidentata is represented by a single living species, the aardvark. The Uranotheria (elephants and their kin) and Perissodactyla (horses, rhinoceroses, and their kin) are examples of orders in which far greater diversity occurred in the late Paleogene and Neogene periods (about 30 million to about 3 million years ago) than today.`,
-  {
-    class: 'Mammals'
-  }
 ];
 
 const mammalsFact = [
@@ -88,15 +85,13 @@ const mammalImage = [
   },
 ];
 
+const mammalClass = ['Mammals'];
+
 // Aves info
 const aves = [
   `Birds are a group of warm-blooded vertebrate animals constituting the class Aves, characterised by feathers, toothless beaked jaws, the laying of hard-shelled eggs, a high metabolic rate, a four-chambered heart, and a strong yet lightweight skeleton that retains reptile-like characteristics. Birds live worldwide and range in size from the 5.5 cm (2.2 in) bee hummingbird to the 2.8 m (9 ft 2 in) common ostrich. There are over 11,000 living species and they are split into 44 orders. More than half of the world's bird species are passerine or "perching" birds. Nearly all birds have wings whose development varies according to the life style of each species. Wings, which are modified forelimbs, gave birds the ability to fly, although further evolution has led to the loss of flight in some birds, including ratites, penguins, and diverse endemic island species. The only known groups without wings are the extinct moa and elephant birds. Birds are the only extant members of Dinosauria, and are a type of paravian theropods. The digestive and respiratory systems of birds are also uniquely adapted for flight. Some bird species of aquatic environments, particularly seabirds and some waterbirds, have further evolved for swimming. The study of birds is called ornithology.`,
 
   `Birds evolved from earlier theropods, and thus constitute the only known living dinosaurs. Whilst traditional Linnaean taxonomy placed birds in their own class (owing to their unique morphology and being the only group of animals other than mammals where all its species are warm-blooded), birds are considered reptiles in the modern cladistic sense of the term. Their closest living relatives are the crocodilians, both forming a clade known as archosaurs. Birds are descendants of the primitive avialans (whose members include Archaeopteryx) which first appeared during the Late Jurassic. According to some estimates, modern birds (Neornithes) evolved in the Late Cretaceous or between the Early and Late Cretaceous (100 Ma) and diversified dramatically around the time of the Cretaceous–Paleogene extinction event 66 million years ago, which killed off the pterosaurs and all non-ornithuran dinosaurs.`,
-
-  {
-    class: 'Aves'
-  }
 
 ];
 
@@ -176,6 +171,8 @@ const avesImage = [
   },
 ];
 
+const avesClass = ['Aves'];
+
 // Reptiles info
 const reptilia = [
   `Reptiles, as commonly defined, are tetrapod vertebrate animals with an ectothermic metabolism and amniotic development. Reptiles traditionally comprise four orders: Testudines (turtles), Crocodilia (crocodiles, alligators and gharials), Squamata (lizards and snakes) and Rhynchocephalia (tuatara), with about 12,000 extant species listed in the Reptile Database. The study of the traditional reptile orders, customarily in combination with the study of modern amphibians, is called herpetology.`,
@@ -183,10 +180,6 @@ const reptilia = [
   `Reptiles have been subject to several conflicting taxonomic definitions. In classical evolutionary taxonomy, reptiles are gathered together under the class Reptilia (/rɛpˈtɪliə/ rep-TIL-ee-ə), which corresponds to common usage. Modern cladistic taxonomy regards that group as paraphyletic, since genetic and paleontological evidence has determined that birds (class Aves) are the only surviving group of Dinosauria, a major clade of diapsids that are more closely related to crocodilians than to other living reptiles, and thus birds are nested among reptiles (under the clade Archosauria) from a phylogenetic perspective. Many cladistic systems therefore redefine Reptilia as a clade (monophyletic group) including birds, though the precise definition of this clade varies between authors. A similar concept is clade Sauropsida, which refers to all amniotes more closely related to modern reptiles than to mammals.`,
 
   `Most reptiles have a continuous external covering of epidermal scales. Reptile scales contain a unique type of keratin called beta keratin; the scales and interscalar skin also contain alpha keratin, which is a trait shared with other vertebrates. Keratin is the main component of reptilian scales. Scales may be very small, as in the microscopic tubercular scales of dwarf geckos (Sphaerodactylus), or relatively large, as in the body scales of many groups of lizards and snakes. The largest scales are the scutes covering the shell of a turtle or the plates of a crocodile.`,
-
-  {
-    class: 'Reptilia'
-  }
 
 ];
 
@@ -266,6 +259,8 @@ const reptiliaImage = [
   },
 ];
 
+const reptiliaClass = ['Reptilia'];
+
 // Amphibians info
 const amphibians = [
   `Amphibians are ectothermic, anamniotic, four-limbed vertebrate animals that constitute the class Amphibia. In its broadest sense, it is a paraphyletic group encompassing all tetrapods, but excluding the amniotes (tetrapods with an amniotic membrane, such as modern reptiles, birds and mammals). All extant (living) amphibians belong to the monophyletic subclass Lissamphibia, with three living orders: Anura (frogs and toads), Urodela (salamanders), and Gymnophiona (caecilians). Evolved to be mostly semiaquatic, amphibians have adapted to inhabit a wide variety of habitats, with most species living in freshwater, wetland or terrestrial ecosystems (such as riparian woodland, fossorial and even arboreal habitats). Their life cycle typically starts out as aquatic larvae with gills known as tadpoles, but some species have developed behavioural adaptations to bypass this.`,
@@ -273,10 +268,6 @@ const amphibians = [
   `The earliest amphibians evolved in the Devonian period from tetrapodomorph sarcopterygians (lobe-finned fish with articulated limb-like fins) that evolved primitive lungs, which were helpful in adapting to dry land. They diversified and became ecologically dominant during the Carboniferous and Permian periods, but were later displaced in terrestrial environments by early reptiles and basal synapsids (predecessors of mammals). The origin of modern lissamphibians, which first appeared during the Early Triassic, around 250 million years ago, has long been contentious. The most popular hypothesis is that they likely originated from temnospondyls, the most diverse group of prehistoric amphibians, during the Permian period.[6] Another hypothesis is that they emerged from lepospondyls.[7] A fourth group of lissamphibians, the Albanerpetontidae, became extinct around 2 million years ago.`,
 
   `The number of known amphibian species is approximately 8,000, of which nearly 90% are frogs. The smallest amphibian (and vertebrate) in the world is a frog from New Guinea (Paedophryne amauensis) with a length of just 7.7 mm (0.30 in). The largest living amphibian is the 1.8 m (5 ft 11 in) South China giant salamander (Andrias sligoi), but this is dwarfed by prehistoric temnospondyls such as Mastodonsaurus which could reach up to 6 m (20 ft) in length.[8] The study of amphibians is called batrachology, while the study of both reptiles and amphibians is called herpetology.`,
-
-  {
-    class: 'Amphibians'
-  }
 ];
 
 const amphibiansFact = [
@@ -355,6 +346,8 @@ const amphibianImage = [
   },
 ];
 
+const amphibianClass = ['Amphibian'];
+
 // Pisces info
 const pisces = [
   `A fish is an aquatic, anamniotic, gill-bearing vertebrate animal with a tough cranium to protect the brain, but lacking limbs with digits. Fish can be grouped into the more basal jawless fish and the more common jawed fish, the latter including all living cartilaginous and bony fish, as well as the extinct placoderms and acanthodians. In a break from the long tradition of grouping all fish into a single class (Pisces), modern phylogenetics views fish as a paraphyletic group that includes all vertebrates except tetrapods. In English, the plural of "fish" is fish when referring to individuals and fishes when referring to species.`,
@@ -364,10 +357,6 @@ const pisces = [
   `There are over 33,000 extant species of fish, easily the largest group of vertebrates and more than all species of the other traditional classes, namely amphibians, reptiles, birds, and mammals, combined. Most fish belong to the class Actinopterygii, the ray-finned fishes, which accounts for approximately half of all living vertebrates.`,
 
   `The earliest fish appeared during the Cambrian as small filter feeders; they continued to evolve through the Paleozoic, diversifying into many forms. The earliest fish with dedicated respiratory gills and paired fins, the ostracoderms, had heavy bony plates that served as protective exoskeletons against invertebrate predators. The first fish with jaws, the placoderms, appeared in the Silurian and greatly diversified during the Devonian, the "Age of Fishes".`,
-
-  {
-    class: 'Pisces'
-  }
 ];
 
 const piscesFact = [
@@ -446,6 +435,8 @@ const piscesImage = [
   },
 ];
 
+const piscesClass = ['Pisces'];
+
 // Insecta info
 const insecta = [
   `Insects (from Latin insectum) are invertebrates of the class Insecta. They are the largest group within the arthropod phylum. Insects have an exoskeleton, a three-part body (head, thorax and abdomen), three pairs of jointed legs, compound eyes, and a pair of antennae. Insects are the most diverse group of animals, with more than a million described species; they represent more than half of all animal species.`,
@@ -455,10 +446,6 @@ const insecta = [
   `Most insects reproduce by laying eggs. Insect growth is constrained by the inelastic exoskeleton, so development involves a series of molts. The immature stages often differ from the adults in structure, habit, and habitat. Groups that undergo four-stage metamorphosis often have a nearly immobile pupa. Adult insects typically move about by walking and flying; some can swim. Insects are the only invertebrates that can achieve sustained powered flight; insect flight evolved just once. Many insects are at least partly aquatic, and have larvae with gills; in some species, the adults too are aquatic. Some species, such as water striders, can walk on the surface of water. Insects are mostly solitary, but some, such as bees, ants and termites, are social and live in large, well-organized colonies. Others, such as earwigs, provide maternal care, guarding their eggs and young. Insects can communicate with each other in a variety of ways. Male moths can sense the pheromones of female moths over great distances. Other species communicate with sounds: crickets stridulate, or rub their wings together, to attract a mate and repel other males. Lampyrid beetles communicate with light.`,
 
   `Insects that undergo three-stage metamorphosis lack a pupa, developing through a series of increasingly adult-like nymphal stages. Fossilized insects of enormous size have been found from the Paleozoic era, including giant dragonfly-like insects with wingspans of 55 to 70 cm (22 to 28 in). The most diverse insect groups appear to have coevolved with flowering plants. Humans regard many insects as pests, especially those that damage crops, and attempt to control them using insecticides and other techniques. Others are parasitic, and may act as vectors of diseases. Insect pollinators are essential to the reproduction of many flowering plants and so to their ecosystems. Many insects are ecologically beneficial as predators of pest insects, while a few provide direct economic benefit. Two species in particular are economically important and were domesticated many centuries ago: silkworms for silk and honey bees for honey. Insects are intentionally consumed as food in 80% of the world's nations, by people in roughly 3,000 ethnic groups. Human activities are having serious effects on insect biodiversity.`,
-
-  {
-    class: 'Insecta'
-  }
 ];
 
 const insectaFact = [
@@ -537,24 +524,32 @@ const insectaImage = [
   },
 ];
 
+const insectaClass = ['Insecta'];
+
 
 export {
   mammals, 
   mammalsFact,
   mammalImage,
+  mammalClass,
   aves,
   avesFact,
   avesImage,
+  avesClass,
   reptilia,
   reptiliaFact,
   reptiliaImage,
+  reptiliaClass,
   amphibians,
   amphibiansFact,
   amphibianImage,
+  amphibianClass,
   pisces,
   piscesFact,
   piscesImage,
+  piscesClass,
   insecta,
   insectaFact,
-  insectaImage
+  insectaImage,
+  insectaClass,
 };
