@@ -100,10 +100,39 @@
 @apply flex justify-center items-center;
 }
 
+@utility will-fade{
+ will-change: opacity, transform;
+}
+
 @utility col-center {
 @apply flex flex-col justify-center items-center;
 }
 
 @utility custom-padding{
-  @apply px-14
+  @apply px-14 box-border;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+
+@media (max-width: 767px) {
+  .is-flipped {
+    transform: rotateY(180deg);
+  }
+}
+
+.image-info {
+  container-type: inline-size;
+}
+
+.image-info h1 {
+  font-size: clamp(0.9rem, 4cqw, 1.5rem);
+}
+.image-info p, .image-info li {
+  font-size: clamp(0.7rem, 2.5cqw, 0.95rem);
+  line-height: 1.3;
 }

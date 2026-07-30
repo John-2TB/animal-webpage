@@ -9,27 +9,27 @@
 </head>
 <body class="bg-bg-main text-text-main relative overflow-x-hidden">
   <!-- Navigation scetion -->
-  <nav class="w-full fixed z-50 overflow-x-hidden">
-    <div class="flex flex-col items-center md:gap-0 md:flex-row md:justify-between md:px-5 text-sm">
-      <a href="#hero">
-        <img src="/images/logo.svg" alt="" class="w-20 h-20">
+  <nav class="fixed left-0 top-0 z-50 w-full px-3 py-3 sm:px-4 md:px-5">
+    <div class="mx-auto flex max-w-7xl flex-col items-center gap-2 text-sm md:flex-row md:justify-between md:gap-0">
+      <a href="#hero" class="shrink-0">
+        <img src="/images/logo.svg" alt="" class="h-16 w-16 md:h-20 md:w-20">
       </a>
 
-      <ul class="flex-center gap-3 text-lg font-inter md:gap-12">
-        <li><a href="#mammals">Mammals</a></li>
+      <ul class="flex w-full flex-wrap items-center justify-center gap-2 text-center font-inter text-sm md:ml-auto md:w-auto md:justify-end md:gap-8 md:text-lg lg:gap-12">
+        <li><a href="#mammalia">Mammalia</a></li>
         <li><a href="#aves">Aves</a></li>
-        <li><a href="#reptiles">Reptiles</a></li>
+        <li><a href="#reptilia">Reptilia</a></li>
         <li><a href="#amphibians">Amphibians</a></li>
-        <li><a href="#fishes">Fishes</a></li>
-        <li><a href="#insects">Insects</a></li>
+        <li><a href="#pisces">Pisces</a></li>
+        <li><a href="#insecta">Insecta</a></li>
       </ul>
     </div>
   </nav>
 
   <!-- Hero section -->
-   <section id="hero" class="custom-padding pt-32 md:pt-50 grid grid-cols-1 bg-[url(/images/noise.png)] w-full h-vh md:h-[134vh]">
+   <section id="hero" class="custom-padding overflow-hidden pt-32 md:pt-50 grid grid-cols-1 bg-[url(/images/noise.png)] w-full h-vh md:h-[134vh]">
     <div class=" self-start md:col-span-3 relative">
-      <h1 class="font-climate text-6xl leading-18 md:text-7xl relative" id="hero-text">THE<span class="md: md:z-10 md:pl-4">UNTAMED</span></h1>
+      <h1 class="font-climate text-4xl md:text-7xl relative" id="hero-text">THE<span class="md: md:z-10 md:pl-4">UNTAMED</span></h1>
       <p class="font-bebas text-2xl mt-2 text-shadow-black absolute z-10" id="hero-subtext">An interactive visual study of Earth’s species.</p>
     </div>
 
@@ -41,57 +41,104 @@
    </section>
 
    <!-- Mammals Section -->
-    <section id="mammals" class="bg-bg-main w-full custom-padding h-dvh flex flex-col items-center pt-8">
+    <section id="mammalia" class="bg-bg-main w-full custom-padding  flex flex-col items-center pt-8 pb-20 relative">
       <div class="flex flex-col items-center justify-center">
-        <h1 class="font-syne text-4xl font-extrabold ">01. Class: Mammalia</h1>
-        <h2 class="font-syne font-extrabold">THE WARM-BLOODED ADAPTORS</h2>
+        <h1 class="font-syne text-4xl font-extrabold class-header-text">01. Class: Mammalia</h1>
+        <h2 class="font-syne font-extrabold class-subtext">THE WARM-BLOODED ADAPTORS</h2>
       </div>
 
       <div class="pt-4 grid grid-cols-1 gap-9 md:grid-cols-2">
         <!-- Text Area -->
-        <div class="flex flex-col items-center gap-4">
+        <div class="flex flex-col items-center gap-4 relative">
           
-          <div id="mammals-info">
+          <div class="will-fade class-info">
             
           </div>
 
-          <div class="border-t-2 border-accent/30 pl-4">
-            <h2 class="font-syne font-bold text-xl text-accent mb-3 uppercase tracking-wide flex items-center" id="mammals-fact-header"></h2>
+          <div class="border-t-2 border-accent/30 pl-4 will-fade">
+            <h2 class="font-syne font-bold text-xl text-accent mb-3 uppercase tracking-wide flex items-center class-fact-header"></h2>
 
-            <ul class="font-inter text-sm text-text-muted space-y-2.5 list-disc list-inside" id="mammals-fact">
+            <ul class="font-inter text-sm text-text-muted space-y-2.5 list-disc list-inside class-fact" >
 
             </ul>
           </div>
         </div>
 
         <!-- Image Area -->
-        <div class="md:col-span-1 relative overflow-hidden w-full h-full">
+        <div class="md:col-span-1 relative overflow-hidden w-full h-full will-fade class-images">
           <div class="grid grid-cols-4">
 
-            <div class="relative overflow-hidden hidden md:inline-block after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none col-span-2 rounded-tl-lg">
-              <img src="/images/zebra-2.jpg" alt="Zebra" class="w-100% h-full object-cover">
+            <div class="relative md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="" alt="Zebra" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
             </div>
-            <div class="relative overflow-hidden hidden md:inline-block after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none col-span-2 rounded-tr-lg">
-              <img src="/images/monkey.jpg" alt="Zebra" class="w-100% h-auto object-cover">
+
+            <div class="relative md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/monkey.jpg" alt="Monkey" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
             </div>
 
           </div>
 
           <div class="grid grid-cols-4">
 
-            <div class="relative overflow-hidden hidden md:inline-block after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none col-span-4">
-              <img src="/images/squirrel.jpg" alt="Zebra" class="w-full max-h-48 object-cover">
+            <div class="relative  md:block aspect-2/1 col-span-4 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/squirrel.jpg" alt="Squirrel" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
             </div>
 
           </div>
 
           <div class="grid grid-cols-4">
 
-            <div class="relative overflow-hidden hidden md:inline-block after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none col-span-2  rounded-bl-lg">
-              <img src="/images/gorilla-2.jpg" alt="Gorilla" class="w-100% h-full object-cover">
+            <div class="relative md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/gorilla-2.jpg" alt="Gorilla" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
             </div>
-            <div class="relative overflow-hidden hidden md:inline-block after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none col-span-2  rounded-br-lg">
-              <img src="/images/elephant-2.jpg" alt="Cheetah" class="w-100% h-full object-cover">
+            
+            <div class="relative md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/elephant-2.jpg" alt="Elephant" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
             </div>
 
           </div>
@@ -100,6 +147,567 @@
       </div>
     </section>
 
+
+   <!-- Aves Section -->
+    <section id="aves" class="bg-bg-main w-full custom-padding  flex flex-col items-center  pb-20 relative">
+      <div class="flex flex-col items-center justify-center">
+        <h1 class="font-syne text-4xl font-extrabold class-header-text">02. Class: Aves</h1>
+        <h2 class="font-syne font-extrabold class-subtext">THE ULTIMATE EVOLUTIONARY PIONEERS</h2>
+      </div>
+
+      <div class="pt-4 grid grid-cols-1 gap-9 md:grid-cols-2">
+        <!-- Text Area -->
+        <div class="flex flex-col items-center gap-4 relative">
+          
+          <div class="will-fade class-info">
+            
+          </div>
+
+          <div class="border-t-2 border-accent/30 pl-4 will-fade">
+            <h2 class="font-syne font-bold text-xl text-accent mb-3 uppercase tracking-wide flex items-center class-fact-header"></h2>
+
+            <ul class="font-inter text-sm text-text-muted space-y-2.5 list-disc list-inside class-fact" >
+
+            </ul>
+          </div>
+        </div>
+
+        <!-- Image Area -->
+        <div class="md:col-span-1 relative overflow-hidden w-full h-full will-fade class-images">
+          <div class="grid grid-cols-4">
+
+            <div class="relative md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/parrot.jpg" alt="Parrot" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+            <div class="relative md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/puffin.jpg" alt="Puffin Bird" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="grid grid-cols-4">
+
+            <div class="relative md:block aspect-2/1 col-span-4 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/vulture.jpg" alt="Vulture" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="grid grid-cols-4">
+
+            <div class="relative md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/humming-bird.jpg" alt="Gorilla" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+            <div class="relative md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/ostrich.jpg" alt="Elephant" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+          
+      </div>
+    </section>
+
+
+
+
+   <!-- Reptiles Section -->
+    <section id="reptilia" class="bg-bg-main w-full custom-padding  flex flex-col items-center  pb-20 relative">
+      <div class="flex flex-col items-center justify-center">
+        <h1 class="font-syne text-4xl font-extrabold class-header-text">03. Class: Reptilia</h1>
+        <h2 class="font-syne font-extrabold class-subtext">THE WATER-INDEPENDENT CONQUERORS</h2>
+      </div>
+
+      <div class="pt-4 grid grid-cols-1 gap-9 md:grid-cols-2">
+        <!-- Text Area -->
+        <div class="flex flex-col items-center gap-4 relative">
+          
+          <div class="will-fade class-info">
+            
+          </div>
+
+          <div class="border-t-2 border-accent/30 pl-4 will-fade">
+            <h2 class="font-syne font-bold text-xl text-accent mb-3 uppercase tracking-wide flex items-center class-fact-header"></h2>
+
+            <ul class="font-inter text-sm text-text-muted space-y-2.5 list-disc list-inside class-fact" >
+
+            </ul>
+          </div>
+        </div>
+
+        <!-- Image Area -->
+        <div class="md:col-span-1 relative overflow-hidden w-full h-full will-fade class-images">
+          <div class="grid grid-cols-4">
+
+            <div class="relative md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/parrot.jpg" alt="Parrot" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+            <div class="relative md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/puffin.jpg" alt="Puffin Bird" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="grid grid-cols-4">
+
+            <div class="relative md:block aspect-2/1 col-span-4 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/vulture.jpg" alt="Vulture" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="grid grid-cols-4">
+
+            <div class="relative md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/humming-bird.jpg" alt="Gorilla" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+            <div class="relative md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/ostrich.jpg" alt="Elephant" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+          
+      </div>
+    </section>
+
+
+
+
+   <!-- Amphibians Section -->
+    <section id="amphibians" class="bg-bg-main w-full custom-padding  flex flex-col items-center  pb-20 relative">
+      <div class="flex flex-col items-center justify-center">
+        <h1 class="font-syne text-4xl font-extrabold class-header-text">04. Class: Amphibians</h1>
+        <h2 class="font-syne font-extrabold class-subtext">THE DUAL-LIFE TRANSFORMERS</h2>
+      </div>
+
+      <div class="pt-4 grid grid-cols-1 gap-9 md:grid-cols-2">
+        <!-- Text Area -->
+        <div class="flex flex-col items-center gap-4 relative">
+          
+          <div class="will-fade class-info">
+            
+          </div>
+
+          <div class="border-t-2 border-accent/30 pl-4 will-fade">
+            <h2 class="font-syne font-bold text-xl text-accent mb-3 uppercase tracking-wide flex items-center class-fact-header"></h2>
+
+            <ul class="font-inter text-sm text-text-muted space-y-2.5 list-disc list-inside class-fact" >
+
+            </ul>
+          </div>
+        </div>
+
+        <!-- Image Area -->
+        <div class="md:col-span-1 relative overflow-hidden w-full h-full will-fade class-images">
+          <div class="grid grid-cols-4">
+
+            <div class="relative md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/parrot.jpg" alt="Parrot" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+            <div class="relative md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/puffin.jpg" alt="Puffin Bird" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="grid grid-cols-4">
+
+            <div class="relative md:block aspect-2/1 col-span-4 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/vulture.jpg" alt="Vulture" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="grid grid-cols-4">
+
+            <div class="relative md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/humming-bird.jpg" alt="Gorilla" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+            <div class="relative md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/ostrich.jpg" alt="Elephant" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+          
+      </div>
+    </section>
+
+
+
+   <!-- Pisces Section -->
+    <section id="pisces" class="bg-bg-main w-full custom-padding  flex flex-col items-center  pb-20 relative">
+      <div class="flex flex-col items-center justify-center">
+        <h1 class="font-syne text-4xl font-extrabold class-header-text">05. Class: Pisces</h1>
+        <h2 class="font-syne font-extrabold class-subtext">THE HYDRODYNAMIC MASTERS</h2>
+      </div>
+
+      <div class="pt-4 grid grid-cols-1 gap-9 md:grid-cols-2">
+        <!-- Text Area -->
+        <div class="flex flex-col items-center gap-4 relative">
+          
+          <div class="will-fade class-info">
+            
+          </div>
+
+          <div class="border-t-2 border-accent/30 pl-4 will-fade">
+            <h2 class="font-syne font-bold text-xl text-accent mb-3 uppercase tracking-wide flex items-center class-fact-header"></h2>
+
+            <ul class="font-inter text-sm text-text-muted space-y-2.5 list-disc list-inside class-fact" >
+
+            </ul>
+          </div>
+        </div>
+
+        <!-- Image Area -->
+        <div class="md:col-span-1 relative overflow-hidden w-full h-full will-fade class-images">
+          <div class="grid grid-cols-4">
+
+            <div class="relative md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/parrot.jpg" alt="Parrot" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+            <div class="relative md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/puffin.jpg" alt="Puffin Bird" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="grid grid-cols-4">
+
+            <div class="relative md:block aspect-2/1 col-span-4 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/vulture.jpg" alt="Vulture" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="grid grid-cols-4">
+
+            <div class="relative md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/humming-bird.jpg" alt="Gorilla" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+            <div class="relative md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/ostrich.jpg" alt="Elephant" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+          
+      </div>
+    </section>
+
+
+
+
+   <!-- Insecta Section -->
+    <section id="insecta" class="bg-bg-main w-full custom-padding  flex flex-col items-center  pb-20 relative">
+      <div class="flex flex-col items-center justify-center">
+        <h1 class="font-syne text-4xl font-extrabold class-header-text">06. Class: Insecta</h1>
+        <h2 class="font-syne font-extrabold class-subtext">The MICRO-ENGINEERED CONQUERORS</h2>
+      </div>
+
+      <div class="pt-4 grid grid-cols-1 gap-9 md:grid-cols-2">
+        <!-- Text Area -->
+        <div class="flex flex-col items-center gap-4 relative">
+          
+          <div class="will-fade class-info">
+            
+          </div>
+
+          <div class="border-t-2 border-accent/30 pl-4 will-fade">
+            <h2 class="font-syne font-bold text-xl text-accent mb-3 uppercase tracking-wide flex items-center class-fact-header"></h2>
+
+            <ul class="font-inter text-sm text-text-muted space-y-2.5 list-disc list-inside class-fact" >
+
+            </ul>
+          </div>
+        </div>
+
+        <!-- Image Area -->
+        <div class="md:col-span-1 relative overflow-hidden w-full h-full will-fade class-images">
+          <div class="grid grid-cols-4">
+
+            <div class="relative md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/parrot.jpg" alt="Parrot" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+            <div class="relative md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/puffin.jpg" alt="Puffin Bird" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="grid grid-cols-4">
+
+            <div class="relative md:block aspect-2/1 col-span-4 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/vulture.jpg" alt="Vulture" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="grid grid-cols-4">
+
+            <div class="relative md:block aspect-square col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/humming-bird.jpg" alt="Gorilla" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+            <div class="relative md:inline-block  col-span-2 rounded-tl-lg perspective-[1000px] group ">
+              <div class="relative transform-3d w-full h-full duration-500 transition-transform group-hover:rotate-y-180">
+                <!-- Front Card -->
+                <div class="w-full h-full absolute backface-hidden after:absolute after:inset-0 after:bg-[url(/images/noise.png)] after:pointer-events-none">
+                  <img src="/images/ostrich.jpg" alt="Elephant" class="w-full h-full object-cover image-src">
+                </div>
+                <!-- Back Card -->
+                <div class="w-full h-full absolute backface-hidden rotate-y-180 bg-bg-card flex flex-col justify-center items-center image-info">
+                  
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+          
+      </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="w-full h-full bg-bg-card flex flex-col custom-padding pt-8 pb-2">
+      <div class="flex flex-col gap-4">
+        <h1 class="text-accent font-bold text-3xl">FAUNA</h1>
+        <div class="flex gap-8">
+          <a href=""><img src="/images/github.svg" alt="GitHub" class="w-10 h-auto" title="GitHub"></a>
+          <a href=""><img src="/images/linkedin.svg" alt="LinkedIn" class="w-10 h-auto" title="LinkedIn"></a>
+        </div>
+
+        <p>FAUNA &copy; ALl Right Reserved 2026.</p>
+      </div>
+    </footer>
   <script type="module" src="./src/main.js"></script>
 </body>
 </html>
