@@ -1,3 +1,5 @@
+### Codveda-level3-animated-page
+
 # Fauna
 
 Fauna is an interactive wildlife information website that presents different animal classes and their characteristics through a visually engaging, scroll-based experience.
