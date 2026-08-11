@@ -1,4 +1,4 @@
-### Codveda-level3-animated-page
+## Codveda-level3-animated-page
 
 # Fauna
 
